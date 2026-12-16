@@ -1,0 +1,17 @@
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\obj\Debug\net8.0\G_Office.LEADSMAR.csproj.AssemblyReference.cache
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\obj\Debug\net8.0\G_Office.LEADSMAR.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\obj\Debug\net8.0\G_Office.LEADSMAR.AssemblyInfoInputs.cache
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\obj\Debug\net8.0\G_Office.LEADSMAR.AssemblyInfo.cs
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\obj\Debug\net8.0\G_Office.LEADSMAR.csproj.CoreCompileInputs.cache
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\bin\Debug\net8.0\G_Office.LEADSMAR.deps.json
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\bin\Debug\net8.0\G_Office.LEADSMAR.dll
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\bin\Debug\net8.0\G_Office.LEADSMAR.pdb
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\obj\Debug\net8.0\G_Office.423B40D3.Up2Date
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\obj\Debug\net8.0\G_Office.LEADSMAR.dll
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\obj\Debug\net8.0\refint\G_Office.LEADSMAR.dll
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\obj\Debug\net8.0\G_Office.LEADSMAR.pdb
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\obj\Debug\net8.0\ref\G_Office.LEADSMAR.dll
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\bin\Debug\net8.0\DevExpress.ExpressApp.Blazor.v25.1.dll
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\bin\Debug\net8.0\DevExpress.ExpressApp.Blazor.v25.1.xml
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\bin\Debug\net8.0\G_Office.Core.dll
+C:\Users\user04\source\repos\G-Office\G_Office.LEADSMAR\bin\Debug\net8.0\G_Office.Core.pdb

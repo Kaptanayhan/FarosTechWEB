@@ -1,0 +1,17 @@
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\bin\Debug\net8.0\CONSULTANCY.deps.json
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\bin\Debug\net8.0\CONSULTANCY.dll
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\bin\Debug\net8.0\CONSULTANCY.pdb
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\obj\Debug\net8.0\CONSULTANCY.csproj.AssemblyReference.cache
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\obj\Debug\net8.0\CONSULTANCY.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\obj\Debug\net8.0\CONSULTANCY.AssemblyInfoInputs.cache
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\obj\Debug\net8.0\CONSULTANCY.AssemblyInfo.cs
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\obj\Debug\net8.0\CONSULTANCY.csproj.CoreCompileInputs.cache
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\obj\Debug\net8.0\CONSULTA.97EB3677.Up2Date
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\obj\Debug\net8.0\CONSULTANCY.dll
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\obj\Debug\net8.0\refint\CONSULTANCY.dll
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\obj\Debug\net8.0\CONSULTANCY.pdb
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\obj\Debug\net8.0\ref\CONSULTANCY.dll
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\bin\Debug\net8.0\DevExpress.ExpressApp.Blazor.v25.1.dll
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\bin\Debug\net8.0\DevExpress.ExpressApp.Blazor.v25.1.xml
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\bin\Debug\net8.0\G_Office.Core.dll
+C:\Users\user04\source\repos\G-Office\CONSULTANCY\bin\Debug\net8.0\G_Office.Core.pdb

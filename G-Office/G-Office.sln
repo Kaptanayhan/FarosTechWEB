@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G_Office.Core", "..\G_Office.Module\G_Office.Core.csproj", "{60319E85-1A7D-F7C0-D398-148B63EAF0F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G_Office.Win", "..\G_Office.Win\G_Office.Win.csproj", "{1F2173D4-52C2-C29F-11A5-6BD2FEAAAF4C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G_Office.Blazor.Server", "..\G_Office.Blazor.Server\G_Office.Blazor.Server.csproj", "{C83FA6A5-25F8-55D6-2CEE-B3EA3F6A7D7B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CONSULTANCY", "CONSULTANCY\CONSULTANCY.csproj", "{15A49EF3-0963-FCAE-E663-A337EE930869}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G_Office.LEADSMAR", "G_Office.LEADSMAR\G_Office.LEADSMAR.csproj", "{4E861CF4-4FBF-1DD6-1F90-793FCC048E20}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		EasyTest|Any CPU = EasyTest|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{60319E85-1A7D-F7C0-D398-148B63EAF0F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60319E85-1A7D-F7C0-D398-148B63EAF0F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60319E85-1A7D-F7C0-D398-148B63EAF0F6}.EasyTest|Any CPU.ActiveCfg = EasyTest|Any CPU
+		{60319E85-1A7D-F7C0-D398-148B63EAF0F6}.EasyTest|Any CPU.Build.0 = EasyTest|Any CPU
+		{60319E85-1A7D-F7C0-D398-148B63EAF0F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60319E85-1A7D-F7C0-D398-148B63EAF0F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F2173D4-52C2-C29F-11A5-6BD2FEAAAF4C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F2173D4-52C2-C29F-11A5-6BD2FEAAAF4C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F2173D4-52C2-C29F-11A5-6BD2FEAAAF4C}.EasyTest|Any CPU.ActiveCfg = EasyTest|Any CPU
+		{1F2173D4-52C2-C29F-11A5-6BD2FEAAAF4C}.EasyTest|Any CPU.Build.0 = EasyTest|Any CPU
+		{1F2173D4-52C2-C29F-11A5-6BD2FEAAAF4C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F2173D4-52C2-C29F-11A5-6BD2FEAAAF4C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C83FA6A5-25F8-55D6-2CEE-B3EA3F6A7D7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C83FA6A5-25F8-55D6-2CEE-B3EA3F6A7D7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C83FA6A5-25F8-55D6-2CEE-B3EA3F6A7D7B}.EasyTest|Any CPU.ActiveCfg = EasyTest|Any CPU
+		{C83FA6A5-25F8-55D6-2CEE-B3EA3F6A7D7B}.EasyTest|Any CPU.Build.0 = EasyTest|Any CPU
+		{C83FA6A5-25F8-55D6-2CEE-B3EA3F6A7D7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C83FA6A5-25F8-55D6-2CEE-B3EA3F6A7D7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{15A49EF3-0963-FCAE-E663-A337EE930869}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15A49EF3-0963-FCAE-E663-A337EE930869}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15A49EF3-0963-FCAE-E663-A337EE930869}.EasyTest|Any CPU.ActiveCfg = EasyTest|Any CPU
+		{15A49EF3-0963-FCAE-E663-A337EE930869}.EasyTest|Any CPU.Build.0 = EasyTest|Any CPU
+		{15A49EF3-0963-FCAE-E663-A337EE930869}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15A49EF3-0963-FCAE-E663-A337EE930869}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E861CF4-4FBF-1DD6-1F90-793FCC048E20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E861CF4-4FBF-1DD6-1F90-793FCC048E20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E861CF4-4FBF-1DD6-1F90-793FCC048E20}.EasyTest|Any CPU.ActiveCfg = EasyTest|Any CPU
+		{4E861CF4-4FBF-1DD6-1F90-793FCC048E20}.EasyTest|Any CPU.Build.0 = EasyTest|Any CPU
+		{4E861CF4-4FBF-1DD6-1F90-793FCC048E20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E861CF4-4FBF-1DD6-1F90-793FCC048E20}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {79A2AF3D-D60C-4DB2-B4C4-C5A9A82C2465}
+	EndGlobalSection
+EndGlobal
