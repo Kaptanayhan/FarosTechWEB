@@ -1,0 +1,653 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\user04\\source\\repos\\G_Office.Blazor.Server\\G_Office.Blazor.Server.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\user04\\source\\repos\\G-Office\\CONSULTANCY\\CONSULTANCY.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\user04\\source\\repos\\G-Office\\CONSULTANCY\\CONSULTANCY.csproj",
+        "projectName": "CONSULTANCY",
+        "projectPath": "C:\\Users\\user04\\source\\repos\\G-Office\\CONSULTANCY\\CONSULTANCY.csproj",
+        "packagesPath": "C:\\Users\\user04\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\user04\\source\\repos\\G-Office\\CONSULTANCY\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 25.1\\Components\\Offline Packages",
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\user04\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 25.1.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\DevExpress 25.1\\Components\\System\\Components\\Packages": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\user04\\source\\repos\\G_Office.Module\\G_Office.Core.csproj": {
+                "projectPath": "C:\\Users\\user04\\source\\repos\\G_Office.Module\\G_Office.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "DevExpress.ExpressApp": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.AuditTrail.Xpo": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.CloneObject": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.CodeAnalysis": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.ConditionalAppearance": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Dashboards": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Notifications": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Objects": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Office": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.ReportsV2": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Scheduler": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.StateMachine": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Validation": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.ViewVariantsModule": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Xpo": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.Persistent.Base": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.Persistent.BaseImpl.Xpo": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[5.2.2, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.14.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\user04\\source\\repos\\G-Office\\G_Office.LEADSMAR\\G_Office.LEADSMAR.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\user04\\source\\repos\\G-Office\\G_Office.LEADSMAR\\G_Office.LEADSMAR.csproj",
+        "projectName": "G_Office.LEADSMAR",
+        "projectPath": "C:\\Users\\user04\\source\\repos\\G-Office\\G_Office.LEADSMAR\\G_Office.LEADSMAR.csproj",
+        "packagesPath": "C:\\Users\\user04\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\user04\\source\\repos\\G-Office\\G_Office.LEADSMAR\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 25.1\\Components\\Offline Packages",
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\user04\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 25.1.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\DevExpress 25.1\\Components\\System\\Components\\Packages": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\user04\\source\\repos\\G_Office.Module\\G_Office.Core.csproj": {
+                "projectPath": "C:\\Users\\user04\\source\\repos\\G_Office.Module\\G_Office.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "DevExpress.ExpressApp": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.AuditTrail.Xpo": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.CloneObject": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.CodeAnalysis": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.ConditionalAppearance": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Dashboards": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Notifications": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Objects": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Office": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.ReportsV2": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Scheduler": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.StateMachine": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Validation": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.ViewVariantsModule": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Xpo": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.Persistent.Base": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.Persistent.BaseImpl.Xpo": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[5.2.2, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.14.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\user04\\source\\repos\\G_Office.Blazor.Server\\G_Office.Blazor.Server.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\user04\\source\\repos\\G_Office.Blazor.Server\\G_Office.Blazor.Server.csproj",
+        "projectName": "G_Office.Blazor.Server",
+        "projectPath": "C:\\Users\\user04\\source\\repos\\G_Office.Blazor.Server\\G_Office.Blazor.Server.csproj",
+        "packagesPath": "C:\\Users\\user04\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\user04\\source\\repos\\G_Office.Blazor.Server\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 25.1\\Components\\Offline Packages",
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\user04\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 25.1.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\DevExpress 25.1\\Components\\System\\Components\\Packages": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\user04\\source\\repos\\G-Office\\CONSULTANCY\\CONSULTANCY.csproj": {
+                "projectPath": "C:\\Users\\user04\\source\\repos\\G-Office\\CONSULTANCY\\CONSULTANCY.csproj"
+              },
+              "C:\\Users\\user04\\source\\repos\\G-Office\\G_Office.LEADSMAR\\G_Office.LEADSMAR.csproj": {
+                "projectPath": "C:\\Users\\user04\\source\\repos\\G-Office\\G_Office.LEADSMAR\\G_Office.LEADSMAR.csproj"
+              },
+              "C:\\Users\\user04\\source\\repos\\G_Office.Module\\G_Office.Core.csproj": {
+                "projectPath": "C:\\Users\\user04\\source\\repos\\G_Office.Module\\G_Office.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "DevExpress.Drawing.Skia": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Blazor": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.CodeAnalysis": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Dashboards.Blazor": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.FileAttachment.Blazor": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.MultiTenancy.Blazor.Xpo": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Notifications.Blazor": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Office.Blazor": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.ReportsV2.Blazor": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Scheduler.Blazor": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Security.Xpo": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.TreeListEditors": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Validation.Blazor": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "Google.Apis.Auth": {
+              "target": "Package",
+              "version": "[1.75.0, )"
+            },
+            "Google.Apis.Docs.v1": {
+              "target": "Package",
+              "version": "[1.74.0.4134, )"
+            },
+            "Google.Apis.Drive.v3": {
+              "target": "Package",
+              "version": "[1.75.0.4192, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\user04\\source\\repos\\G_Office.Module\\G_Office.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\user04\\source\\repos\\G_Office.Module\\G_Office.Core.csproj",
+        "projectName": "G_Office.Core",
+        "projectPath": "C:\\Users\\user04\\source\\repos\\G_Office.Module\\G_Office.Core.csproj",
+        "packagesPath": "C:\\Users\\user04\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\user04\\source\\repos\\G_Office.Module\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 25.1\\Components\\Offline Packages",
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\user04\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 25.1.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\DevExpress 25.1\\Components\\System\\Components\\Packages": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Azure.Identity": {
+              "target": "Package",
+              "version": "[1.17.1, )"
+            },
+            "DevExpress.ExpressApp": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.AuditTrail.Xpo": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Chart": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.CloneObject": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.CodeAnalysis": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.ConditionalAppearance": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Dashboards": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Kpi": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.MultiTenancy.Xpo": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Notifications": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Objects": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Office": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.PivotChart": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.PivotGrid": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.ReportsV2": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Scheduler": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.ScriptRecorder": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Security": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Security.Xpo": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.StateMachine": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.TreeListEditors": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Validation": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.ViewVariantsModule": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.ExpressApp.Xpo": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.Persistent.Base": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "DevExpress.Persistent.BaseImpl.Xpo": {
+              "target": "Package",
+              "version": "[25.1.8-pre-25338, )"
+            },
+            "Google.Apis.Auth": {
+              "target": "Package",
+              "version": "[1.75.0, )"
+            },
+            "Google.Apis.Docs.v1": {
+              "target": "Package",
+              "version": "[1.74.0.4134, )"
+            },
+            "Google.Apis.Drive.v3": {
+              "target": "Package",
+              "version": "[1.75.0.4192, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[5.2.2, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.14.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

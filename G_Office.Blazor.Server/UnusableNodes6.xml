@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application>
+  <Views Id="Views">
+    <ListView Id="CoreDictionary_ListView">
+      <Columns Id="Columns">
+        <ColumnInfo Id="ImageName" Width="108" />
+      </Columns>
+    </ListView>
+    <ListView Id="CoreDictionary_LookupListView">
+      <Columns Id="Columns">
+        <ColumnInfo Id="@80db99f2-2c88-4fe8-8e69-cb3b8200482a" PropertyName="ImageName" Width="66" Index="0" Caption="" />
+        <ColumnInfo Id="Name" Index="1" />
+      </Columns>
+    </ListView>
+    <DashboardView Id="Settings_DashboardView">
+      <Items Id="Items">
+        <DashboardViewItem Id="@cb4d02eb-90e3-4e6e-be84-d1f52dc4e5b4" ViewId="CoreDictionary_ListView" />
+      </Items>
+    </DashboardView>
+  </Views>
+  <NavigationItems Id="NavigationItems">
+    <Items Id="Items">
+      <Item Id="Ayarlar">
+        <Items Id="Items">
+          <Item Id="@a077b967-28ae-4eec-9b13-6138d1614dad" ViewId="@e7d1f0d7-dfef-48d4-b93a-a64a56077442" />
+        </Items>
+      </Item>
+    </Items>
+  </NavigationItems>
+</Application>

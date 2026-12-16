@@ -1,0 +1,71 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <Deterministic>false</Deterministic>
+    <AssemblyVersion>1.0.*</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Configurations>Debug;Release;EasyTest</Configurations>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Model.xafml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Model.xafml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="DevExpress.Drawing.Skia" Version="25.1.8-pre-25338" />
+    <PackageReference Include="DevExpress.ExpressApp.Blazor" Version="25.1.8-pre-25338" />
+    <PackageReference Include="DevExpress.ExpressApp.CodeAnalysis" Version="25.1.8-pre-25338" />
+    <PackageReference Include="DevExpress.ExpressApp.Dashboards.Blazor" Version="25.1.8-pre-25338" />
+    <PackageReference Include="DevExpress.ExpressApp.FileAttachment.Blazor" Version="25.1.8-pre-25338" />
+    <PackageReference Include="DevExpress.ExpressApp.MultiTenancy.Blazor.Xpo" Version="25.1.8-pre-25338" />
+    <PackageReference Include="DevExpress.ExpressApp.Notifications.Blazor" Version="25.1.8-pre-25338" />
+    <PackageReference Include="DevExpress.ExpressApp.Office.Blazor" Version="25.1.8-pre-25338" />
+    <PackageReference Include="DevExpress.ExpressApp.ReportsV2.Blazor" Version="25.1.8-pre-25338" />
+    <PackageReference Include="DevExpress.ExpressApp.Scheduler.Blazor" Version="25.1.8-pre-25338" />
+    <PackageReference Include="DevExpress.ExpressApp.Security.Xpo" Version="25.1.8-pre-25338" />
+    <PackageReference Include="DevExpress.ExpressApp.TreeListEditors" Version="25.1.8-pre-25338" />
+    <PackageReference Include="DevExpress.ExpressApp.Validation.Blazor" Version="25.1.8-pre-25338" />
+    <PackageReference Include="Google.Apis.Auth" Version="1.75.0" />
+    <PackageReference Include="Google.Apis.Docs.v1" Version="1.74.0.4134" />
+    <PackageReference Include="Google.Apis.Drive.v3" Version="1.75.0.4192" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="UnusableNodes.xml">
+      <DependentUpon>Model.xafml</DependentUpon>
+    </None>
+    <None Update="UnusableNodes1.xml">
+      <DependentUpon>Model.xafml</DependentUpon>
+    </None>
+    <None Update="UnusableNodes2.xml">
+      <DependentUpon>Model.xafml</DependentUpon>
+    </None>
+    <None Update="UnusableNodes3.xml">
+      <DependentUpon>Model.xafml</DependentUpon>
+    </None>
+    <None Update="UnusableNodes4.xml">
+      <DependentUpon>Model.xafml</DependentUpon>
+    </None>
+    <None Update="UnusableNodes5.xml">
+      <DependentUpon>Model.xafml</DependentUpon>
+    </None>
+    <None Update="UnusableNodes6.xml">
+      <DependentUpon>Model.xafml</DependentUpon>
+    </None>
+    <None Update="UnusableNodes7.xml">
+      <DependentUpon>Model.xafml</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Editors\ProgressBar\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\G-Office\CONSULTANCY\CONSULTANCY.csproj" />
+    <ProjectReference Include="..\G-Office\G_Office.LEADSMAR\G_Office.LEADSMAR.csproj" />
+    <ProjectReference Include="..\G_Office.Module\G_Office.Core.csproj" />
+  </ItemGroup>
+</Project>

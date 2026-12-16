@@ -1,0 +1,38 @@
+﻿@using G_Office.Blazor.Server.Models
+@using System.Collections.Generic
+
+<div class="d-flex flex-column flex-md-row gap-3 mb-3 w-100">
+    @if (Cards != null && Cards.Count > 0)
+    {
+        @foreach (var card in Cards)
+        {
+            <!-- flex-fill sayesinde kaç kart varsa alanı EŞİT böler -->
+            <div class="card flex-fill shadow-sm border-0 border-start border-4 border-@card.Theme bg-body-tertiary">
+                <div class="card-body py-2 px-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <div class="text-muted small fw-bold text-uppercase">@card.Title</div>
+                            <div class="h3 mb-0 fw-bold text-@card.Theme">@card.Value</div>
+                            <div class="text-secondary extra-small">@card.DataTitle</div>
+                        </div>
+                        @if (!string.IsNullOrEmpty(card.IconCss))
+                        {
+                            <i class="@card.IconCss fs-2 text-@card.Theme opacity-50"></i>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    }
+</div>
+
+@code {
+    [Parameter] public List<KpiCardModel> Cards { get; set; } = new();
+
+    // Veriler değiştiğinde arayüzü yenileyen metot
+    public void UpdateCards(List<KpiCardModel> newCards)
+    {
+        Cards = newCards;
+        StateHasChanged();
+    }
+}

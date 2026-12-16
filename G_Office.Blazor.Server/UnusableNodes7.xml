@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application>
+  <NavigationItems Id="NavigationItems">
+    <Items Id="Items">
+      <Item Id="Ayarlar">
+        <Items Id="Items">
+          <Item Id="Tanimlar" ViewId="@e7d1f0d7-dfef-48d4-b93a-a64a56077442" />
+        </Items>
+      </Item>
+    </Items>
+  </NavigationItems>
+</Application>

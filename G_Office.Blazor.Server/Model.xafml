@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application>
+  <ActionDesign>
+    <Actions>
+      <Action Id="OpenEntitySettingAction" ImageName="GroupFieldsCollection" Caption="VeriForm Ayarları" ToolTip="Bu ekran için Dinamik Form ayarlarını açar." QuickAccess="True" />
+    </Actions>
+  </ActionDesign>
+  <NavigationItems NavigationStyle="Accordion">
+    <Items>
+      <Item Id="Ayarlar">
+        <Items>
+          <Item Id="Tanimlars" Caption="Tanımlar" IsNewNode="True">
+            <Items IsNewNode="True">
+              <Item Id="ApprovedDocumentType_ListView" ViewId="ApprovedDocumentType_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+              <Item Id="CertificateType_ListView" ViewId="CertificateType_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+              <Item Id="CompanyType_ListView" ViewId="CompanyType_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+              <Item Id="CrewRank_ListView" ViewId="CrewRank_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+              <Item Id="Department_ListView" ViewId="Department_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+              <Item Id="DutyLevel_ListView" ViewId="DutyLevel_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+              <Item Id="EndorsementComp_ListView" ViewId="EndorsementComp_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+              <Item Id="EndorsementExtra_ListView" ViewId="EndorsementExtra_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+              <Item Id="EndorsementType_ListView" ViewId="EndorsementType_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+              <Item Id="Flag_ListView" ViewId="Flag_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+              <Item Id="OfficialStatementType_ListView" ViewId="OfficialStatementType_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+              <Item Id="ShipStatus_ListView" ViewId="ShipStatus_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+              <Item Id="ShipType_ListView" ViewId="ShipType_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+              <Item Id="Title_ListView" ViewId="Title_ListView" ObjectKey="" ImageName="Travel_Passport" IsNewNode="True" />
+            </Items>
+          </Item>
+        </Items>
+      </Item>
+      <Item Id="Ayarlar/Tanımlamalar" Caption="Tanımlar" Removed="True" />
+      <Item Id="KPI" Removed="True" />
+      <Item Id="Reports">
+        <Items>
+          <Item Id="Analysis_ListView" Removed="True" />
+        </Items>
+      </Item>
+    </Items>
+  </NavigationItems>
+  <Options UIType="TabbedMDI" RestoreTabbedMdiLayout="True" ShowTabImage="True" VirtualScrollingEnabled="True" />
+  <SchemaModules>
+    <SchemaModule Name="CloneObjectModule" Version="25.1.7.0" IsNewNode="True" />
+    <SchemaModule Name="SchedulerBlazorModule" Version="25.1.7.0" IsNewNode="True" />
+    <SchemaModule Name="SchedulerModuleBase" Version="25.1.7.0" IsNewNode="True" />
+    <SchemaModule Name="SystemModule" Version="25.1.7.0" IsNewNode="True" />
+  </SchemaModules>
+  <Views>
+    <ListView Id="ApplicationUser_DrivePermissions_ListView" AllowNew="False" InlineEditMode="Batch" AllowEdit="True" ImageName="BO_Security_Permission" />
+    <ListView Id="ApprovedDocumentType_ListView" InlineEditMode="Batch" />
+    <ListView Id="AppTask_ListView" EditorTypeName="G_Office.Blazor.Server.Editors.KanbanListEditor" />
+    <ListView Id="AppTask_SubTasks_ListView" AllowEdit="True" InlineEditMode="Batch" NewItemRowPosition="Top" AllowLink="False" AllowUnlink="False" ImageName="Actions_Check" AllowNew="True" />
+    <ListView Id="CertificateType_ListView" InlineEditMode="Batch" />
+    <ListView Id="CompanyType_ListView" InlineEditMode="Batch" />
+    <ListView Id="CrewRank_ListView" InlineEditMode="Batch" />
+    <ListView Id="Department_ListView" InlineEditMode="Batch" />
+    <ListView Id="DictionaryBase_ListView" InlineEditMode="Batch" NewItemRowPosition="Top" AllowEdit="True" />
+    <ListView Id="DutyLevel_ListView" InlineEditMode="Batch" />
+    <ListView Id="EndorsementComp_ListView" InlineEditMode="Batch" />
+    <ListView Id="EndorsementExtra_ListView" InlineEditMode="Batch" />
+    <ListView Id="EndorsementType_ListView" InlineEditMode="Batch" />
+    <ListView Id="Flag_ListView" InlineEditMode="Batch" />
+    <ListView Id="GoogleFolders_ListView" AllowNew="False" AllowLink="False" AllowUnlink="False" Criteria="" EditorTypeName="DevExpress.ExpressApp.Blazor.Editors.DxTreeListEditor" KeyFieldName="Oid" HasChildrenFieldName="ParentFolder" ParentKeyFieldName="ParentFolder" ImageName="BO_Folder" MasterDetailMode="ListViewAndDetailView">
+      <Columns>
+        <ColumnInfo Id="ParentFolder" Index="-1" />
+        <ColumnInfo Id="Name" Width="226" />
+        <ColumnInfo Id="GoogleDriveFolderId" Index="1" />
+      </Columns>
+    </ListView>
+    <ListView Id="OfficialStatementType_ListView" InlineEditMode="Batch" />
+    <DashboardView Id="Settings_DashboardView" Caption="Settings_DashboardView" IsNewNode="True">
+      <Items IsNewNode="True">
+        <DashboardViewItem Id="@bc9a9226-2367-4ff6-b7ca-11dabd3ecb1b" ViewId="DocumentSequence_ListView" IsNewNode="True" />
+      </Items>
+      <Layout IsNewNode="True">
+        <LayoutGroup Id="Main" ShowCaption="False" Caption="Main(1)" Direction="Vertical" Index="0" RelativeSize="100" CaptionLocation="Left" HorizontalAlign="Left" VerticalAlign="Top" CaptionVerticalAlignment="Top" IsNewNode="True" />
+      </Layout>
+    </DashboardView>
+    <ListView Id="ShipStatus_ListView" InlineEditMode="Batch" />
+    <ListView Id="ShipType_ListView" InlineEditMode="Batch" />
+    <DetailView Id="TestEntity_DetailView">
+      <Items>
+        <PropertyEditor Id="CompletionRate" PropertyEditorType="DevExpress.ExpressApp.Blazor.Editors.ProgressBarPropertyEditor" AllowEdit="False" />
+      </Items>
+    </DetailView>
+    <ListView Id="Title_ListView" InlineEditMode="Batch" />
+  </Views>
+</Application>
