@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application>
+  <NavigationItems Id="NavigationItems">
+    <Items Id="Items">
+      <Item Id="Test İşlemleri">
+        <Items Id="Items">
+          <Item Id="TestEntity_ListView" ViewId="TestEntity22_DashboardView" />
+        </Items>
+      </Item>
+    </Items>
+  </NavigationItems>
+</Application>

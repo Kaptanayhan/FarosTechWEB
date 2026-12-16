@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application Title="G-Office">
+  <BOModel>
+    <Class Name="DevExpress.Persistent.BaseImpl.PermissionPolicy.PermissionPolicyUser" Caption="Base User" />
+  </BOModel>
+  <Options>
+    <LayoutManagerOptions RequiredFieldMark="*" />
+  </Options>
+  <SchemaModules>
+    <SchemaModule Name="CloneObjectModule" Version="25.1.7.0" IsNewNode="True" />
+    <SchemaModule Name="SchedulerModuleBase" Version="25.1.7.0" IsNewNode="True" />
+    <SchemaModule Name="SystemModule" Version="25.1.7.0" IsNewNode="True" />
+  </SchemaModules>
+  <Views>
+    <ListView Id="ApplicationUser_ListView" Caption="Users" />
+    <ListView Id="DictionaryBase_ListView" AllowEdit="True" DataAccessMode="Client" NewItemRowPosition="Top" />
+    <ListView Id="GoogleFolders_ListView">
+      <Columns>
+        <ColumnInfo Id="ParentFolder" Index="-1" />
+        <ColumnInfo Id="Name" Width="235" />
+        <ColumnInfo Id="GoogleDriveFolderId" Index="1" />
+      </Columns>
+    </ListView>
+  </Views>
+</Application>

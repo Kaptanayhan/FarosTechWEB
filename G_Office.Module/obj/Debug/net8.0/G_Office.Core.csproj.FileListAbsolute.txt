@@ -1,0 +1,15 @@
+C:\Users\user04\source\repos\G_Office.Module\bin\Debug\net8.0\G_Office.Core.deps.json
+C:\Users\user04\source\repos\G_Office.Module\bin\Debug\net8.0\G_Office.Core.dll
+C:\Users\user04\source\repos\G_Office.Module\bin\Debug\net8.0\G_Office.Core.pdb
+C:\Users\user04\source\repos\G_Office.Module\bin\Debug\net8.0\DevExpress.ExpressApp.Blazor.v25.1.dll
+C:\Users\user04\source\repos\G_Office.Module\bin\Debug\net8.0\DevExpress.ExpressApp.Blazor.v25.1.xml
+C:\Users\user04\source\repos\G_Office.Module\obj\Debug\net8.0\G_Office.Core.csproj.AssemblyReference.cache
+C:\Users\user04\source\repos\G_Office.Module\obj\Debug\net8.0\G_Office.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user04\source\repos\G_Office.Module\obj\Debug\net8.0\G_Office.Core.AssemblyInfoInputs.cache
+C:\Users\user04\source\repos\G_Office.Module\obj\Debug\net8.0\G_Office.Core.AssemblyInfo.cs
+C:\Users\user04\source\repos\G_Office.Module\obj\Debug\net8.0\G_Office.Core.csproj.CoreCompileInputs.cache
+C:\Users\user04\source\repos\G_Office.Module\obj\Debug\net8.0\G_Office.1275D15B.Up2Date
+C:\Users\user04\source\repos\G_Office.Module\obj\Debug\net8.0\G_Office.Core.dll
+C:\Users\user04\source\repos\G_Office.Module\obj\Debug\net8.0\refint\G_Office.Core.dll
+C:\Users\user04\source\repos\G_Office.Module\obj\Debug\net8.0\G_Office.Core.pdb
+C:\Users\user04\source\repos\G_Office.Module\obj\Debug\net8.0\ref\G_Office.Core.dll
